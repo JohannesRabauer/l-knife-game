@@ -23,4 +23,4 @@ const config = {
   scene: [BootScene, MainScene, UIScene],
 };
 
-new Phaser.Game(config);
+window.game = new Phaser.Game(config);
