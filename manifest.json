@@ -1,0 +1,18 @@
+{
+  "name": "Insel-Abenteuer",
+  "short_name": "Insel-Abenteuer",
+  "description": "Wachse mit deiner Insel, sammle Waffen und besiege Geister, Skelette und den Eis-Tyrannen!",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#8fd6ff",
+  "theme_color": "#2f8fc9",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
